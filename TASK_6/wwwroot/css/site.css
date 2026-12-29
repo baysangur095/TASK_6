@@ -379,3 +379,24 @@ body {
         border-radius: 6px;
         font-weight: 600;
     }
+
+.toolbar-item:has(#seed) {
+    flex: 1.5;
+    min-width: 245px;
+}
+
+#seed {
+    min-width: 0;
+    font-variant-numeric: tabular-nums;
+}
+
+    #seed::-webkit-inner-spin-button,
+    #seed::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+
+#seed {
+    appearance: textfield;
+    -moz-appearance: textfield;
+}

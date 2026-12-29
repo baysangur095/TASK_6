@@ -1,0 +1,163 @@
+﻿@{
+    ViewData["Title"] = "Movie Store";
+}
+
+<div class="movie-container">
+
+    <h1 class="page-title">Movie Store</h1>
+
+    <div class="movie-toolbar">
+
+        <div class="toolbar-item">
+            <label for="locale">Language</label>
+            <select id="locale" class="form-select"></select>
+        </div>
+
+        <div class="toolbar-item">
+            <label for="seed">Seed</label>
+            <div class="input-group">
+                <input id="seed"
+                       type="number"
+                       class="form-control"
+                       value="42"
+                       min="0"
+                       max="281474976710655">
+
+                <button id="randomSeed"
+                        class="btn btn-outline-secondary">
+                    ↻
+                </button>
+            </div>
+        </div>
+
+        <div class="toolbar-item">
+            <label for="likes">
+                Likes: <span id="likesValue">3.5</span>
+            </label>
+
+            <input id="likes"
+                   type="range"
+                   min="0"
+                   max="10"
+                   step="0.1"
+                   value="3.5"
+                   class="form-range">
+        </div>
+
+        <div class="toolbar-item">
+            <label for="reviews">Reviews</label>
+
+            <input id="reviews"
+                   type="number"
+                   min="0"
+                   max="10"
+                   step="0.1"
+                   value="2.5"
+                   class="form-control">
+        </div>
+
+        <div class="toolbar-item">
+            <label>View</label>
+
+            <div class="btn-group">
+                <button id="tableMode"
+                        class="btn btn-primary">
+                    Table
+                </button>
+
+                <button id="galleryMode"
+                        class="btn btn-outline-primary">
+                    Gallery
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="errorMessage"
+         class="alert alert-danger d-none">
+    </div>
+
+    <div id="tableContainer" class="table-responsive">
+
+        <table class="table table-hover movie-table">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Title</th>
+                    <th>Actors</th>
+                    <th>Year</th>
+                    <th>Genre</th>
+                </tr>
+            </thead>
+
+            <tbody id="movieTable"></tbody>
+        </table>
+
+        <div class="pagination-controls">
+            <button id="previousPage"
+                    class="btn btn-outline-primary">
+                Previous
+            </button>
+
+            <span id="pageNumber">Page 1</span>
+
+            <button id="nextPage"
+                    class="btn btn-outline-primary">
+                Next
+            </button>
+        </div>
+
+    </div>
+
+    <div id="galleryContainer"
+         class="movie-gallery d-none">
+    </div>
+
+    <div id="loading"
+         class="text-center p-4 d-none">
+        Loading movies...
+    </div>
+
+    <div id="scrollSentinel"></div>
+
+</div>
+
+<dialog id="trailerDialog" class="trailer-dialog">
+
+    <div class="trailer-header">
+        <span id="trailerTitle"></span>
+
+        <button id="closeTrailer"
+                type="button"
+                class="trailer-close">
+            ✕
+        </button>
+    </div>
+
+    <div id="trailerStage" class="trailer-stage">
+
+        <video id="trailerVideo"
+               playsinline
+               muted
+               preload="auto">
+        </video>
+
+        <div id="trailerText"
+             class="trailer-text">
+        </div>
+
+    </div>
+
+    <div class="trailer-progress">
+        <div id="trailerProgressBar"></div>
+    </div>
+
+    <audio id="trailerAudio"></audio>
+
+</dialog>
+
+@section Scripts {
+    <script src="~/js/movies.js"
+            asp-append-version="true"></script>
+}

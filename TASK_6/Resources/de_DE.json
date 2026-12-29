@@ -1,0 +1,62 @@
+﻿{
+  "locale": "de",
+  "titlePrefixes": [
+    "Der letzte",
+    "Der dunkle",
+    "Der stille",
+    "Der verlorene",
+    "Der geheime",
+    "Der goldene",
+    "Der vergessene",
+    "Der ewige",
+    "Der fremde"
+  ],
+  "titleNouns": [
+    "König",
+    "Schatten",
+    "Horizont",
+    "Traum",
+    "Sturm",
+    "Krieger",
+    "Weg",
+    "Moment",
+    "Winter",
+    "Sommer",
+    "Morgen",
+    "Stern"
+  ],
+  "genres": [
+    "Action",
+    "Drama",
+    "Komödie",
+    "Thriller",
+    "Horror",
+    "Fantasy",
+    "Science-Fiction",
+    "Abenteuer",
+    "Mystery",
+    "Romanze"
+  ],
+  "reviews": [
+    "Ein unvergessliches Kinoerlebnis.",
+    "Die Schauspieler waren ausgezeichnet.",
+    "Eine überraschend emotionale Geschichte.",
+    "Wunderschöne Bilder und fantastische Musik.",
+    "Das Ende war völlig unerwartet.",
+    "Etwas langsam, aber absolut sehenswert.",
+    "Einer der besten Filme des Jahres.",
+    "Die Geschichte hätte besser sein können.",
+    "Eine hervorragende schauspielerische Leistung.",
+    "Diesen Film würde ich gerne noch einmal sehen.",
+    "Eine interessante Idee mit guter Umsetzung.",
+    "Die Atmosphäre war bis zum Ende spannend."
+  ],
+  "trailerTexts": [
+    "DEMNÄCHST",
+    "DIESEN SOMMER",
+    "DIESEN HERBST",
+    "NUR IM KINO",
+    "EIN NEUES ABENTEUER",
+    "DAS WARTEN HAT EIN ENDE"
+  ]
+}

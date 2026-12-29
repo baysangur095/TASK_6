@@ -1,0 +1,65 @@
+﻿{
+  "locale": "en",
+  "titlePrefixes": [
+    "The Last",
+    "Dark",
+    "Silent",
+    "Lost",
+    "Hidden",
+    "Broken",
+    "Golden",
+    "Midnight",
+    "Beyond the",
+    "Forgotten",
+    "Secret",
+    "Final"
+  ],
+  "titleNouns": [
+    "Kingdom",
+    "Shadow",
+    "Empire",
+    "Horizon",
+    "Journey",
+    "Memory",
+    "Storm",
+    "City",
+    "Dream",
+    "Warrior",
+    "Promise",
+    "Night"
+  ],
+  "genres": [
+    "Action",
+    "Drama",
+    "Comedy",
+    "Thriller",
+    "Horror",
+    "Fantasy",
+    "Science Fiction",
+    "Adventure",
+    "Mystery",
+    "Romance"
+  ],
+  "reviews": [
+    "An unforgettable cinematic experience.",
+    "The acting was absolutely outstanding.",
+    "A surprisingly emotional story.",
+    "Beautiful visuals and a fantastic soundtrack.",
+    "The ending was completely unexpected.",
+    "A little slow, but definitely worth watching.",
+    "One of the best movies I have seen this year.",
+    "The story could have been better.",
+    "Excellent performances from the entire cast.",
+    "I would definitely watch this movie again.",
+    "An interesting concept with great execution.",
+    "The atmosphere kept me engaged until the end."
+  ],
+  "trailerTexts": [
+    "COMING SOON",
+    "THIS SUMMER",
+    "THIS FALL",
+    "ONLY IN THEATERS",
+    "A NEW ADVENTURE",
+    "THE WAIT IS OVER"
+  ]
+}

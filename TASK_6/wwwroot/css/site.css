@@ -18,7 +18,7 @@ html {
 }
 
 body {
-  margin-bottom: 60px;
+  margin-bottom: 0;
 }
 
 .form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
@@ -399,4 +399,38 @@ body {
 #seed {
     appearance: textfield;
     -moz-appearance: textfield;
+}
+
+
+.site-header {
+    background: #111827;
+    color: #ffffff;
+    padding: 18px 30px;
+    border-bottom: 1px solid #374151;
+}
+
+.site-header-content {
+    max-width: 1500px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.site-brand {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+}
+
+    .site-brand:hover {
+        color: #f87171;
+    }
+
+.site-header-label {
+    color: #9ca3af;
+    font-size: 14px;
+    font-weight: 500;
 }

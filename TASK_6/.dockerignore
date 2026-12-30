@@ -1,6 +1,6 @@
-﻿namespace TASK_6
-{
-    public class _
-    {
-    }
-}
+﻿**/bin
+**/obj
+.vs
+.git
+**/*.user
+**/*.zip

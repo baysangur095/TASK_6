@@ -13,9 +13,7 @@
     <None Remove="wwwroot\Новая папка1\**" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Compile Include="Dockerfile" />
-  </ItemGroup>
+  
 
   <ItemGroup>
     <PackageReference Include="Bogus" Version="35.6.5" />
